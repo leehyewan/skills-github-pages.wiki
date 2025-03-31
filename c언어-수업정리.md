@@ -165,6 +165,132 @@ int main()
 ;이 2개면 문장은 3개
 int i =1는 초기화함수
 i<=5 는 조건문
+
+#include <stdio.h>
+
+int main()
+{
+	for (int i = 1; i <= 5; ++i)
+	{
+		printf("hello : %d\n", i);
+
+}
+}
+#include <stdio.h>
+
+int main()
+{
+	for (int i =0; i<5; ++i)
+	{
+		printf("[%d] : %d\n", i, i + 1);
+
+
+}
+}
+#include <stdio.h>
+#include <conio.h>
+int main()
+{
+
+	while(1)
+	{
+		printf("문자 입력 (종료:(q) :");
+		char c = _getch();
+			if (c == 'q')
+				break;
+			printf("hello : %c\n", c);
+
+}
+}
+
+#include <stdio.h>
+#include <conio.h>
+int main()
+{
+	int run = 1;
+	while(run)
+	{
+		printf("문자 입력 (종료:(q) :");
+		char c = _getch();
+		if (c == 'q')
+			run = 0;
+			printf("hello : %c\n", c);
+
+}
+}
+#include <stdio.h>
+int main()
+{
+	for (int i =1; i <= 10; ++i)
+		printf("%d\n", i);
+}
+2씩 짝수로 증가하게할때 
+include <stdio.h>
+int main()
+{
+	for (int i = 2; i <= 10;i =i +2)
+	{
+	
+	printf("%d\n", i);
+}
+}
+
+i를 2로 나눈 나머지
+#include <stdio.h>
+int main()
+{
+	for (int i = 2; i <= 10;i =i +1)
+	{
+	if(i%2 ==0)
+	printf("%d\n", i);
+}
+}
+
+#include <stdio.h>
+int main()
+{
+	for (int i = 2; i <= 10;i =i +1)
+	{
+		if (i % 2 == 0)
+			printf("even : %d\n", i);
+		else
+			printf("odd : %d\n", i);
+}
+}
+#include <stdio.h>
+int main()
+{
+	for (int i = 2; i <= 10;i =i +1)
+	{
+		if (i % 2 == 0)
+			printf("even : %d\n", i);
+		else
+			printf("odd : %d\n", i);
+}
+	int sum = 0;
+	printf("sum=%d\n", sum);
+	sum=sum +1;
+	printf("sum=%d\n", sum);
+	sum = sum + 2;
+	printf("sum=%d\n", sum);
+	sum = sum + 3;
+	printf("sum=%d\n", sum);
+
+}
+
+#include <stdio.h>
+int main()
+{
+	
+	int sum = 0;
+	for (int i = 1; i <= 3; ++i)
+	{
+		sum = sum + i;
+	}
+	printf("sum=%d\n", sum);
+	sum=sum +1;
+	
+}
 ```
 ##### 외워ㅓㅓ
 수치형식= 정수, 실수 두가지뿐
